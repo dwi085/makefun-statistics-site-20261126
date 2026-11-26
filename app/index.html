@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Indonesia in Numbers</title>
+<meta name="description" content="NusaStat: Indonesia's key statistics — population, economy, trade, energy, health and education, with real figures and sources.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+    <span class="tagline">Indonesia in numbers — official figures, plainly explained</span>
+  </div>
+  <nav class="main" aria-label="Sections">
+    <a href="index.html">Overview</a>
+    <a href="economy.html">Economy</a>
+    <a href="population.html">Population</a>
+    <a href="trade.html">Trade</a>
+    <a href="energy.html">Energy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="about.html">Sources &amp; method</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">National statistics · Indonesia</p>
+  <h1>Indonesia in numbers</h1>
+  <p class="lede">The world's fourth most populous country and Southeast Asia's largest economy — 283.5 million people spread across more than 17,000 islands, with an economy of about US$1.4 trillion. Every figure below comes from a named official source, with its year.</p>
+
+  <section aria-label="Key indicators">
+    <div class="grid kpis">
+      <div class="kpi"><div class="label">Population</div><div class="value">283.5M</div><div class="sub">2024 · BPS</div></div>
+      <div class="kpi"><div class="label">GDP (nominal)</div><div class="value">US$1.40T</div><div class="sub">2024 · IMF / BPS</div></div>
+      <div class="kpi"><div class="label">GDP per capita</div><div class="value">US$4,925</div><div class="sub">2024 · IMF</div></div>
+      <div class="kpi"><div class="label">Real GDP growth</div><div class="value">5.03%</div><div class="sub">2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Inflation (CPI)</div><div class="value">1.57%</div><div class="sub">2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Unemployment</div><div class="value">4.91%</div><div class="sub">Aug 2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Poverty rate</div><div class="value">8.57%</div><div class="sub">Sep 2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Trade balance</div><div class="value">+US$31.0B</div><div class="sub">2024 · BPS</div></div>
+    </div>
+  </section>
+
+  <div class="grid two">
+    <section class="card">
+      <h2>Growth, 2015–2024</h2>
+      <canvas class="chart" id="chart-growth" role="img" aria-label="Line chart of real GDP growth, 2015 to 2024"></canvas>
+      <p class="note">Real GDP growth, year on year. The 2020 dip is the COVID-19 recession; growth has held near 5% since 2022. Source: BPS.</p>
+      <p><a href="economy.html">Explore the economy →</a></p>
+    </section>
+    <section class="card">
+      <h2>Trade balance, 2015–2024</h2>
+      <canvas class="chart" id="chart-trade" role="img" aria-label="Bar chart of the goods trade balance, 2015 to 2024"></canvas>
+      <p class="note">Exports minus imports of goods, US$ billion. Indonesia has run a surplus every year since 2020. Source: BPS.</p>
+      <p><a href="trade.html">Explore trade →</a></p>
+    </section>
+  </div>
+
+  <div class="grid two">
+    <section class="card">
+      <h2>Who lives where</h2>
+      <canvas class="chart" id="chart-provinces" role="img" aria-label="Bar chart of the eight largest provinces by population"></canvas>
+      <p class="note">Population by province, millions, 2024 mid-year estimate. Over half of Indonesians live on Java. Source: BPS.</p>
+      <p><a href="population.html">Explore population →</a></p>
+    </section>
+    <section class="card">
+      <h2>How the economy is made up</h2>
+      <canvas class="chart" id="chart-sectors" role="img" aria-label="Bar chart of GDP shares by sector"></canvas>
+      <p class="note">Share of GDP by sector, 2024. Manufacturing is the largest single sector at about 19%. Source: BPS.</p>
+      <p><a href="economy.html">Explore the economy →</a></p>
+    </section>
+  </div>
+
+  <section class="callout">
+    <h3>Start here</h3>
+    <p>New to Indonesian statistics? Read <a href="about.html">Sources &amp; method</a> to see where every number comes from and what "approx." means, or jump straight to <a href="economy.html">Economy</a> for growth, prices and jobs.</p>
+  </section>
+</main>
+<footer class="site">
+  <p>NusaStat is an independent statistics site. Figures are rounded published figures from BPS (Statistics Indonesia), Bank Indonesia, the Ministry of Finance, the World Bank and the IMF; each page names its source and year. Data last reviewed 26 November 2026.</p>
+</footer>
+</body>
+</html>

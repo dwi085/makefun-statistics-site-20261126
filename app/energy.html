@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy — NusaStat</title>
+<meta name="description" content="Indonesia's energy: primary supply mix, electricity generation, coal, renewables and electrification, with sources.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+    <span class="tagline">Indonesia in numbers — official figures, plainly explained</span>
+  </div>
+  <nav class="main" aria-label="Sections">
+    <a href="index.html">Overview</a>
+    <a href="economy.html">Economy</a>
+    <a href="population.html">Population</a>
+    <a href="trade.html">Trade</a>
+    <a href="energy.html">Energy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="about.html">Sources &amp; method</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Energy</p>
+  <h1>Energy: coal-heavy, slowly greening</h1>
+  <p class="lede">Indonesia is the world's largest thermal coal exporter and holds the world's second-largest geothermal potential. Coal still supplies about two-fifths of primary energy and about three-fifths of electricity — but renewables are the stated direction of policy.</p>
+
+  <section aria-label="Key indicators">
+    <div class="grid kpis">
+      <div class="kpi"><div class="label">Coal share of primary energy</div><div class="value">≈ 38%</div><div class="sub">2023 · Min. of Energy (approx.)</div></div>
+      <div class="kpi"><div class="label">Renewables share of primary energy</div><div class="value">≈ 13%</div><div class="sub">2023 · Min. of Energy (approx.)</div></div>
+      <div class="kpi"><div class="label">Coal share of electricity</div><div class="value">≈ 62%</div><div class="sub">2023 · PLN / Min. of Energy (approx.)</div></div>
+      <div class="kpi"><div class="label">Electrification ratio</div><div class="value">≈ 99.7%</div><div class="sub">2024 · Min. of Energy (approx.)</div></div>
+    </div>
+  </section>
+
+  <div class="grid two">
+    <section class="card">
+      <h2>Primary energy supply, 2023</h2>
+      <canvas class="chart" id="chart-energy" role="img" aria-label="Donut chart of the primary energy supply mix, 2023"></canvas>
+      <p class="note">Share of primary energy supply, %. Source: Ministry of Energy and Mineral Resources (approx.).</p>
+    </section>
+    <section class="card">
+      <h2>Electricity generation, 2023</h2>
+      <canvas class="chart" id="chart-power" role="img" aria-label="Donut chart of the electricity generation mix, 2023"></canvas>
+      <p class="note">Share of electricity generation, %. Geothermal alone is about 5% — Indonesia is the world's second-largest geothermal power producer. Source: PLN / Ministry of Energy (approx.).</p>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Energy facts</h2>
+    <dl class="facts">
+      <div><dt>Coal production</dt><dd>≈ 836 million tonnes (2024, record)</dd></div>
+      <div><dt>Coal exports</dt><dd>≈ 500 million tonnes (2024, approx.)</dd></div>
+      <div><dt>Installed power capacity</dt><dd>≈ 75 GW (2024, approx.)</dd></div>
+      <div><dt>Geothermal capacity</dt><dd>≈ 2.4 GW (2024)</dd></div>
+      <div><dt>Renewables target</dt><dd>23% of primary energy by 2025 (policy)</dd></div>
+      <div><dt>Net-zero target</dt><dd>2060 (policy, or sooner)</dd></div>
+    </dl>
+    <p class="note">Sources: Ministry of Energy and Mineral Resources; PLN. Figures marked "approx." are rounded published estimates.</p>
+  </section>
+
+  <section class="callout">
+    <h3>Why coal still dominates</h3>
+    <p>Indonesia sits on some of the world's largest coal reserves, and coal power is cheap and domestic. The energy transition plan (JETP, 2022) aims to peak power-sector emissions by 2030 and reach net zero by 2050 in the power sector — but coal plants built today will run for decades, so the mix changes slowly.</p>
+  </section>
+</main>
+<footer class="site">
+  <p>NusaStat is an independent statistics site. Figures are rounded published figures from BPS (Statistics Indonesia), Bank Indonesia, the Ministry of Finance, the World Bank and the IMF; each page names its source and year. Data last reviewed 26 November 2026.</p>
+</footer>
+</body>
+</html>

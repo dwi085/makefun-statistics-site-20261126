@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population — NusaStat</title>
+<meta name="description" content="Indonesia's population: 283.5 million people, age structure, and the largest provinces, with sources.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+    <span class="tagline">Indonesia in numbers — official figures, plainly explained</span>
+  </div>
+  <nav class="main" aria-label="Sections">
+    <a href="index.html">Overview</a>
+    <a href="economy.html">Economy</a>
+    <a href="population.html">Population</a>
+    <a href="trade.html">Trade</a>
+    <a href="energy.html">Energy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="about.html">Sources &amp; method</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Population</p>
+  <h1>283.5 million people</h1>
+  <p class="lede">Indonesia is the world's fourth most populous country. The median age is about 31, and more than two-thirds of the population is of working age — a demographic dividend that is still open, but narrowing as the population ages.</p>
+
+  <section aria-label="Key indicators">
+    <div class="grid kpis">
+      <div class="kpi"><div class="label">Population</div><div class="value">283.5M</div><div class="sub">2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Median age</div><div class="value">≈ 31 yrs</div><div class="sub">2024 · BPS (approx.)</div></div>
+      <div class="kpi"><div class="label">Working age (15–64)</div><div class="value">68.3%</div><div class="sub">2024 · BPS (approx.)</div></div>
+      <div class="kpi"><div class="label">On Java</div><div class="value">≈ 56%</div><div class="sub">2024 · BPS (approx.)</div></div>
+    </div>
+  </section>
+
+  <div class="grid two">
+    <section class="card">
+      <h2>Age structure, 2024</h2>
+      <canvas class="chart" id="chart-age" role="img" aria-label="Donut chart of population share by age group, 2024"></canvas>
+      <p class="note">Share of population by age group, %. Source: BPS (approx.).</p>
+    </section>
+    <section class="card">
+      <h2>Largest provinces</h2>
+      <canvas class="chart" id="chart-provinces" role="img" aria-label="Bar chart of the eight largest provinces by population"></canvas>
+      <p class="note">Population, millions, 2024 mid-year estimate. Source: BPS.</p>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Provinces by population</h2>
+    <div class="controls">
+      <label for="province-search">Search provinces:</label>
+      <input type="search" id="province-search" placeholder="Type a province name…" aria-label="Search provinces">
+      <span class="source" id="province-count">12 of 12 provinces shown</span>
+    </div>
+    <table class="sortable" id="province-table">
+      <thead><tr><th data-sort="0">Province</th><th data-sort="1">Capital</th><th data-sort="2" class="num">Population (millions)</th></tr></thead>
+      <tbody>
+        <tr><td>West Java</td><td>Bandung</td><td class="num">49.94</td></tr>
+        <tr><td>East Java</td><td>Surabaya</td><td class="num">41.81</td></tr>
+        <tr><td>Central Java</td><td>Semarang</td><td class="num">37.89</td></tr>
+        <tr><td>North Sumatra</td><td>Medan</td><td class="num">15.59</td></tr>
+        <tr><td>Banten</td><td>Serang</td><td class="num">12.43</td></tr>
+        <tr><td>Jakarta</td><td>Jakarta</td><td class="num">10.56</td></tr>
+        <tr><td>South Sulawesi</td><td>Makassar</td><td class="num">9.46</td></tr>
+        <tr><td>Lampung</td><td>Bandar Lampung</td><td class="num">9.42</td></tr>
+        <tr><td>South Sumatra</td><td>Palembang</td><td class="num">8.94</td></tr>
+        <tr><td>Riau</td><td>Pekanbaru</td><td class="num">6.94</td></tr>
+        <tr><td>West Sumatra</td><td>Padang</td><td class="num">5.76</td></tr>
+        <tr><td>East Kalimantan</td><td>Samarinda</td><td class="num">4.03</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Twelve largest provinces; click a column header to sort. Population: 2024 mid-year estimate, BPS.</p>
+  </section>
+</main>
+<footer class="site">
+  <p>NusaStat is an independent statistics site. Figures are rounded published figures from BPS (Statistics Indonesia), Bank Indonesia, the Ministry of Finance, the World Bank and the IMF; each page names its source and year. Data last reviewed 26 November 2026.</p>
+</footer>
+</body>
+</html>

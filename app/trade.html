@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade — NusaStat</title>
+<meta name="description" content="Indonesia's trade: exports, imports, trade balance and top partners, 2015–2024, with sources.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+    <span class="tagline">Indonesia in numbers — official figures, plainly explained</span>
+  </div>
+  <nav class="main" aria-label="Sections">
+    <a href="index.html">Overview</a>
+    <a href="economy.html">Economy</a>
+    <a href="population.html">Population</a>
+    <a href="trade.html">Trade</a>
+    <a href="energy.html">Energy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="about.html">Sources &amp; method</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Trade</p>
+  <h1>What Indonesia buys and sells</h1>
+  <p class="lede">Indonesia exported US$264.7 billion of goods in 2024 and imported US$233.7 billion — a surplus of US$31.0 billion, the fifth straight yearly surplus. China is by far the biggest partner on both sides.</p>
+
+  <section aria-label="Key indicators">
+    <div class="grid kpis">
+      <div class="kpi"><div class="label">Exports of goods</div><div class="value">US$264.7B</div><div class="sub">2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Imports of goods</div><div class="value">US$233.7B</div><div class="sub">2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Trade balance</div><div class="value">+US$31.0B</div><div class="sub">2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Top partner</div><div class="value">China</div><div class="sub">Exports US$62.4B · 2024</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Trade partners, 2024</h2>
+    <div class="controls" id="trade-toggle" role="group" aria-label="Choose trade direction">
+      <button type="button" data-kind="exports" aria-pressed="true">Exports to</button>
+      <button type="button" data-kind="imports" aria-pressed="false">Imports from</button>
+    </div>
+    <canvas class="chart" id="chart-partners" role="img" aria-label="Bar chart of top trade partners, 2024"></canvas>
+    <p class="note" id="partners-note">Top export destinations, 2024, US$ billion. Source: BPS (approx.).</p>
+  </section>
+
+  <div class="grid two">
+    <section class="card">
+      <h2>Exports, 2015–2024</h2>
+      <canvas class="chart" id="chart-exports" role="img" aria-label="Bar chart of exports by destination, 2024"></canvas>
+      <p class="note">Exports by destination, 2024, US$ billion. Source: BPS (approx.).</p>
+    </section>
+    <section class="card">
+      <h2>Trade balance, 2015–2024</h2>
+      <canvas class="chart" id="chart-trade" role="img" aria-label="Bar chart of the goods trade balance, 2015 to 2024"></canvas>
+      <p class="note">Exports minus imports, US$ billion. The 2018–2019 deficits flipped to surplus in 2020. Source: BPS.</p>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Exports and imports, 2015–2024</h2>
+    <table class="sortable">
+      <thead><tr><th data-sort="0">Year</th><th data-sort="1" class="num">Exports (US$B)</th><th data-sort="2" class="num">Imports (US$B)</th><th data-sort="3" class="num">Balance (US$B)</th></tr></thead>
+      <tbody>
+        <tr><td>2015</td><td class="num">150.4</td><td class="num">142.7</td><td class="num">+7.7</td></tr>
+        <tr><td>2016</td><td class="num">145.2</td><td class="num">135.7</td><td class="num">+8.8</td></tr>
+        <tr><td>2017</td><td class="num">168.8</td><td class="num">157.0</td><td class="num">+11.8</td></tr>
+        <tr><td>2018</td><td class="num">180.2</td><td class="num">188.7</td><td class="num">−8.6</td></tr>
+        <tr><td>2019</td><td class="num">167.7</td><td class="num">171.3</td><td class="num">−3.6</td></tr>
+        <tr><td>2020</td><td class="num">163.2</td><td class="num">141.6</td><td class="num">+21.7</td></tr>
+        <tr><td>2021</td><td class="num">231.6</td><td class="num">196.2</td><td class="num">+35.3</td></tr>
+        <tr><td>2022</td><td class="num">291.9</td><td class="num">237.4</td><td class="num">+54.5</td></tr>
+        <tr><td>2023</td><td class="num">258.8</td><td class="num">221.9</td><td class="num">+36.9</td></tr>
+        <tr><td>2024</td><td class="num">264.7</td><td class="num">233.7</td><td class="num">+31.0</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Click a column header to sort. Goods trade, US$ billion. Source: BPS.</p>
+  </section>
+</main>
+<footer class="site">
+  <p>NusaStat is an independent statistics site. Figures are rounded published figures from BPS (Statistics Indonesia), Bank Indonesia, the Ministry of Finance, the World Bank and the IMF; each page names its source and year. Data last reviewed 26 November 2026.</p>
+</footer>
+</body>
+</html>

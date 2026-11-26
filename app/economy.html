@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — NusaStat</title>
+<meta name="description" content="Indonesia's economy: GDP, growth, inflation, unemployment and poverty, 2015–2024, with sources.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+    <span class="tagline">Indonesia in numbers — official figures, plainly explained</span>
+  </div>
+  <nav class="main" aria-label="Sections">
+    <a href="index.html">Overview</a>
+    <a href="economy.html">Economy</a>
+    <a href="population.html">Population</a>
+    <a href="trade.html">Trade</a>
+    <a href="energy.html">Energy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="about.html">Sources &amp; method</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Economy</p>
+  <h1>Indonesia's economy</h1>
+  <p class="lede">Southeast Asia's largest economy: about US$1.40 trillion in 2024 (Rp 22,139 trillion), growing 5.03% in real terms, with inflation at a two-decade low of 1.57%.</p>
+
+  <section aria-label="Key indicators">
+    <div class="grid kpis">
+      <div class="kpi"><div class="label">GDP (nominal)</div><div class="value">US$1.40T</div><div class="sub">2024 · IMF / BPS</div></div>
+      <div class="kpi"><div class="label">GDP per capita</div><div class="value">US$4,925</div><div class="sub">2024 · IMF</div></div>
+      <div class="kpi"><div class="label">Real GDP growth</div><div class="value">5.03%</div><div class="sub">2024 · BPS</div></div>
+      <div class="kpi"><div class="label">Inflation (CPI)</div><div class="value">1.57%</div><div class="sub">2024 · BPS</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Pick a series, 2015–2024</h2>
+    <div class="controls" id="metric-switcher" role="group" aria-label="Choose indicator">
+      <button type="button" data-metric="growth" aria-pressed="true">GDP growth</button>
+      <button type="button" data-metric="inflation" aria-pressed="false">Inflation</button>
+      <button type="button" data-metric="unemployment" aria-pressed="false">Unemployment</button>
+    </div>
+    <canvas class="chart tall" id="chart-metric" role="img" aria-label="Line chart of the selected economic indicator, 2015 to 2024"></canvas>
+    <p class="note" id="metric-note">Real GDP growth, year on year. Source: BPS, 2015–2024.</p>
+  </section>
+
+  <div class="grid two">
+    <section class="card">
+      <h2>GDP, nominal</h2>
+      <canvas class="chart" id="chart-gdp" role="img" aria-label="Bar chart of nominal GDP in US dollars, 2015 to 2024"></canvas>
+      <p class="note">Nominal GDP, US$ trillion. Source: IMF World Economic Outlook, Oct 2025; BPS.</p>
+    </section>
+    <section class="card">
+      <h2>Poverty rate</h2>
+      <canvas class="chart" id="chart-poverty" role="img" aria-label="Line chart of the poverty rate, 2015 to 2024"></canvas>
+      <p class="note">Share of the population below the national poverty line, %. Source: BPS.</p>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>GDP by sector, 2024</h2>
+    <canvas class="chart" id="chart-sectors" role="img" aria-label="Bar chart of GDP shares by sector, 2024"></canvas>
+    <p class="note">Share of GDP, %. Manufacturing leads at about 19%, followed by trade and agriculture. Source: BPS.</p>
+  </section>
+
+  <section class="card">
+    <h2>The decade in a table</h2>
+    <table class="sortable">
+      <thead><tr><th data-sort="0">Year</th><th data-sort="1" class="num">GDP growth %</th><th data-sort="2" class="num">Inflation %</th><th data-sort="3" class="num">Unemployment %</th><th data-sort="4" class="num">Poverty %</th></tr></thead>
+      <tbody>
+        <tr><td>2015</td><td class="num">4.88</td><td class="num">3.35</td><td class="num">6.18</td><td class="num">11.13</td></tr>
+        <tr><td>2016</td><td class="num">5.03</td><td class="num">3.02</td><td class="num">5.61</td><td class="num">10.86</td></tr>
+        <tr><td>2017</td><td class="num">5.07</td><td class="num">3.61</td><td class="num">5.50</td><td class="num">10.64</td></tr>
+        <tr><td>2018</td><td class="num">5.17</td><td class="num">3.13</td><td class="num">5.34</td><td class="num">9.82</td></tr>
+        <tr><td>2019</td><td class="num">5.02</td><td class="num">2.72</td><td class="num">5.23</td><td class="num">9.22</td></tr>
+        <tr><td>2020</td><td class="num">−2.07</td><td class="num">1.68</td><td class="num">7.07</td><td class="num">10.19</td></tr>
+        <tr><td>2021</td><td class="num">3.70</td><td class="num">1.87</td><td class="num">6.49</td><td class="num">9.71</td></tr>
+        <tr><td>2022</td><td class="num">5.31</td><td class="num">5.51</td><td class="num">5.86</td><td class="num">9.57</td></tr>
+        <tr><td>2023</td><td class="num">5.05</td><td class="num">2.61</td><td class="num">5.32</td><td class="num">9.36</td></tr>
+        <tr><td>2024</td><td class="num">5.03</td><td class="num">1.57</td><td class="num">4.91</td><td class="num">8.57</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Click a column header to sort. Growth and inflation: BPS. Unemployment: August survey, BPS. Poverty: September figure, BPS.</p>
+  </section>
+</main>
+<footer class="site">
+  <p>NusaStat is an independent statistics site. Figures are rounded published figures from BPS (Statistics Indonesia), Bank Indonesia, the Ministry of Finance, the World Bank and the IMF; each page names its source and year. Data last reviewed 26 November 2026.</p>
+</footer>
+</body>
+</html>

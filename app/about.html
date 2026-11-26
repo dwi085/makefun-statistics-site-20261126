@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources &amp; method — NusaStat</title>
+<meta name="description" content="Where NusaStat's figures come from, what approx. means, and how the site is built.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Nusa<span>Stat</span></a>
+    <span class="tagline">Indonesia in numbers — official figures, plainly explained</span>
+  </div>
+  <nav class="main" aria-label="Sections">
+    <a href="index.html">Overview</a>
+    <a href="economy.html">Economy</a>
+    <a href="population.html">Population</a>
+    <a href="trade.html">Trade</a>
+    <a href="energy.html">Energy</a>
+    <a href="health.html">Health</a>
+    <a href="education.html">Education</a>
+    <a href="about.html">Sources &amp; method</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Sources &amp; method</p>
+  <h1>Where every number comes from</h1>
+  <p class="lede">NusaStat covers one country — Indonesia — and uses only published figures from official sources. Every figure on this site names its source and year where it appears.</p>
+
+  <section class="card">
+    <h2>Sources</h2>
+    <dl class="facts">
+      <div><dt>BPS — Statistics Indonesia</dt><dd>Population, GDP, inflation, unemployment, poverty, trade, education</dd></div>
+      <div><dt>Bank Indonesia</dt><dd>Monetary and balance-of-payments context</dd></div>
+      <div><dt>Ministry of Finance</dt><dd>Budget and fiscal context</dd></div>
+      <div><dt>Ministry of Energy and Mineral Resources</dt><dd>Energy mix, coal, electricity</dd></div>
+      <div><dt>Ministry of Health</dt><dd>Hospitals, health centres</dd></div>
+      <div><dt>World Bank</dt><dd>Health and education spending</dd></div>
+      <div><dt>IMF World Economic Outlook (Oct 2025)</dt><dd>Nominal GDP and GDP per capita in US dollars</dd></div>
+    </dl>
+  </section>
+
+  <section class="card">
+    <h2>Method</h2>
+    <h3>Rounding</h3>
+    <p>Figures are rounded to a sensible precision — population to one decimal place in millions, GDP to two decimals in trillions. Rounding never changes a figure's meaning.</p>
+    <h3>"Approx."</h3>
+    <p>A figure marked "approx." is a rounded published estimate where the exact published value varies by release or the source itself publishes a range. It is never an invented number.</p>
+    <h3>Years</h3>
+    <p>Most series run 2015–2024, the latest full year available at the time of writing. Each figure carries its own year; where a figure is from an earlier year, the page says so.</p>
+    <h3>What this site is not</h3>
+    <p>NusaStat is an independent site, not affiliated with BPS or any government body. It re-presents public statistics with attribution; it does not collect data itself and it makes no forecasts.</p>
+  </section>
+
+  <section class="card">
+    <h2>How this site works</h2>
+    <p>This site is plain static files — HTML, CSS and JavaScript — with no build step and no network requests. All data lives in <code>data.js</code>; all charts are drawn on canvas by <code>charts.js</code> from that data. It works offline in a desktop browser and on a phone. Data last reviewed 26 November 2026.</p>
+    <p><a href="index.html">Back to the overview →</a></p>
+  </section>
+</main>
+<footer class="site">
+  <p>NusaStat is an independent statistics site. Figures are rounded published figures from BPS (Statistics Indonesia), Bank Indonesia, the Ministry of Finance, the World Bank and the IMF; each page names its source and year. Data last reviewed 26 November 2026.</p>
+</footer>
+</body>
+</html>
